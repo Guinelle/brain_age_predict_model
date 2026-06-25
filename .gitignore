@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Competition data and generated submissions are private.
+data/**/*.csv
+result/*
+!result/.gitkeep
+!data/**/
+!data/**/.gitkeep
