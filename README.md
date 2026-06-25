@@ -35,7 +35,13 @@ data/
 result/
 ```
 
-由于比赛数据和预测结果不能公开，仓库中仅保留 `data` 和 `result` 的目录框架，不包含真实数据文件和 `result/submission.csv`。
+比赛网址：
+
+```text
+https://bhe.med.wanfangdata.com.cn/
+```
+
+由于比赛数据和预测结果不能公开，仓库中仅保留 `data` 和 `result` 的目录框架，不包含真实数据文件和 `result/submission.csv`。请前往比赛网址下载数据后，再放入本项目对应目录。
 
 运行前请将比赛数据放回以下位置：
 
